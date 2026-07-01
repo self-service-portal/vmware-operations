@@ -1,0 +1,16 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: savmware.vmmanagement
+  description: Best Practice Playbook project by SSAP
+  tags:
+    - ansible
+    - playbook
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: self-service-portal/vmware-operations
+spec:
+  type: playbook-project
+  lifecycle: production
+  owner: user:default/admin
